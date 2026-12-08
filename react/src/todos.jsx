@@ -15,9 +15,14 @@ const Todos = () => {
     { id: 3, text: "Clean the house" },
   ];
 
-  tasks.push({ id: 4, text: "Feed the goats" });
-
   /**FUNCTIONS */
+  //   console.log(tasks);
+  const addTask = () => {
+    // alert("Clicked");
+    tasks.push({ id: 4, text: "Feed the goats" });
+    console.log(tasks);
+  };
+
   console.log(tasks);
 
   /**TEMPLATE */
@@ -32,6 +37,10 @@ const Todos = () => {
           </li>
         ))}
       </ul>
+
+      <button style={{ cursor: "pointer" }} onClick={() => addTask()}>
+        ADD TASK
+      </button>
     </div>
   );
 };
