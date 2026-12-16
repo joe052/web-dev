@@ -2,6 +2,7 @@ import React from "react";
 import { createRoot } from "react-dom/client";
 import TodoList from "./src/component";
 import Todos from "./src/todos";
+import Todos2 from "./src/todos2";
 
 function App() {
   return (
@@ -12,7 +13,7 @@ function App() {
       {/* TO DO LIST COMPONENT */}
       <div>
         {/* <TodoList /> */}
-        <Todos />
+        <Todos2 />
       </div>
     </div>
   );
