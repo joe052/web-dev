@@ -21,7 +21,7 @@
 
 // function addImpure(a, b) {
 //   age++;
-//   return age + a*a + b*b;
+//   return age + a + b;
 // }
 
 // console.log("Impure Functions");
@@ -29,6 +29,5 @@
 // console.log(addImpure(2, 3));
 // console.log(addImpure(2, 3));
 
-
-let names = ["Ida","Tracy","Peter"]
-console.log names
+let names = ["Ida", "Tracy", "Peter"];
+console.log(names);
