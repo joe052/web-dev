@@ -31,3 +31,8 @@
 
 let names = ["Ida", "Tracy", "Peter"];
 console.log(names);
+
+// names.push("Joe");
+names = [...names,"Joe"]
+
+console.log(names);
